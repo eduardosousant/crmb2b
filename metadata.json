@@ -1,0 +1,6 @@
+{
+  "name": "CRM B2B - Painel de Prospecção & Prestação de Contas",
+  "description": "Painel comercial e CRM de prestação de contas de prospecção B2B integrado com Supabase (Auth, Database e Storage), visão Kanban e gestão de comprovantes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
